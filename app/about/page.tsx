@@ -6,46 +6,44 @@ import Live2DWidget from '@/components/Live2DWidget'
 export const metadata = genPageMetadata({ title: 'Resume' })
 
 const profile = {
-  enName: 'Sean',
-  cnName: '毕家炜',
-  title: 'JavaScript 全栈工程师',
+  enName: 'WZ',
+  cnName: '吴漳',
+  title: '全栈开发工程师',
   tagline: '清醒时做事，迷茫时读书。',
   intro:
-    '我是毕家炜（Sean），一名以 JavaScript / TypeScript 为主、并有 Golang、Python、Erlang 使用经验的全栈工程师。有后台系统、运营平台等产品独立开发上线经验，并持续通过自动化与 AI 工具提升交付效率。',
-  email: 'seyan.career@gmail.com',
-  wechat: 'seyanB',
+    '我是吴漳（WZ），一名以 JavaScript / TypeScript 为主、并有 Java、Python 使用经验的全栈开发工程师。有后台系统、运营平台等产品独立开发上线经验，并持续通过自动化与 AI 工具提升交付效率。',
+  email: '728176166@qq.com',
+  wechat: '728176166',
   github: 'https://github.com/SeYan1996',
   npm: 'https://www.npmjs.com/~seyan',
-  avatar: '/static/images/avatar.png',
+  avatar: '/static/images/avatar.jpg',
   location: '深圳',
-  birth: '1996.04',
-  edu: '武汉科技大学 · 网络工程 · 本科',
+  birth: '本科应届毕业生',
+  edu: '广州软件学院 · 软件工程 · 本科',
 }
 
 const highlights = [
-  { label: '工作年限', value: '8+' },
-  { label: '完整项目交付', value: '20+' },
-  { label: '主攻方向', value: 'Web · Node · AI' },
+  { label: '工作年限', value: '2+' },
+  { label: '完整项目交付', value: '10+' },
+  { label: '主攻方向', value: 'Web · Java · AI' },
 ]
 
 const skillGroups = [
   {
     title: '前端',
-    items: ['Vue 2 / 3', 'React', 'TypeScript', 'Tailwind CSS', 'Ant Design', 'NaiveUI', 'ECharts'],
+    items: [
+      'Vue 2 / 3',
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'Ant Design',
+      'JavaScript',
+      'ECharts',
+    ],
   },
   {
     title: '后端',
-    items: [
-      'Node.js',
-      'Nest.js',
-      'Egg.js',
-      'Koa',
-      'Think.js',
-      'Golang',
-      'Beego',
-      'Python',
-      'Erlang',
-    ],
+    items: ['Node.js', 'Java', 'Python', 'Erlang'],
   },
   {
     title: '数据存储',
@@ -53,16 +51,16 @@ const skillGroups = [
   },
   {
     title: '工程化 & 基础设施',
-    items: ['Docker', 'Serverless / AWS Lambda', 'Linux', 'CI/CD', '低代码 amis'],
+    items: ['Docker', 'Linux', 'CI/CD', '低代码 amis'],
   },
 ]
 
 const experiences = [
   {
     period: '2026.02 - 2026.05',
-    role: 'AI 全栈工程师',
-    company: 'OpenArt',
-    stack: ['Next.js', 'TypeScript', 'Fal', 'Inngest', 'Firebase', 'AI', 'OpenStore'],
+    role: 'AI 全栈开发工程师',
+    company: 'DJI大疆创新',
+    stack: ['JavaScript', 'TypeScript', 'Fal', 'Inngest', 'Firebase', 'AI', 'OpenStore'],
     points: [
       '参与 AI 创作产品的全栈开发，围绕文生图、图生图、图生视频等核心场景搭建端到端生成链路',
       '接入 Fal 等模型平台，封装统一的模型调用层，处理参数编排、任务提交、结果轮询与异常兜底',
@@ -73,7 +71,7 @@ const experiences = [
   },
   {
     period: '2024.09 - 2026.01',
-    role: '全栈工程师',
+    role: '全栈开发工程师',
     company: '天悦互娱',
     stack: ['Nest.js', 'TypeScript', 'React', 'PostgreSQL', 'Firebase', 'AI', 'RevenueCat'],
     points: [
@@ -86,7 +84,7 @@ const experiences = [
   },
   {
     period: '2023.07 - 2024.09',
-    role: '全栈工程师',
+    role: '全栈开发工程师',
     company: '唯品会',
     stack: ['Nest.js', 'TypeScript', 'Vue 3', 'NaiveUI', 'MySQL'],
     points: [
@@ -97,7 +95,7 @@ const experiences = [
   },
   {
     period: '2021.09 - 2023.06',
-    role: '全栈工程师',
+    role: '全栈开发工程师',
     company: 'Bigo',
     stack: ['Egg.js', 'Vue', 'Ant Design', 'amis', 'MySQL'],
     points: [
@@ -109,7 +107,7 @@ const experiences = [
   },
   {
     period: '2018.07 - 2021.09',
-    role: '全栈工程师',
+    role: '全栈开发工程师',
     company: '深圳来画',
     stack: ['Node.js', 'Vue', 'Golang', 'MySQL', 'Redis', 'Serverless', 'Docker'],
     points: [
