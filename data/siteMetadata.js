@@ -1,9 +1,9 @@
 /** @type {import("pliny/config").PlinyConfig } */
 const siteMetadata = {
-  title: 'Sean Lab',
-  author: 'Sean',
-  headerTitle: 'Sean Lab',
-  description: 'Sean 的全栈工程与 AI 实战笔记。',
+  title: 'WZ Lab',
+  author: 'WZ',
+  headerTitle: 'WZ Lab',
+  description: 'WZ 的全栈工程与 AI 实战笔记。',
   language: 'en-us',
   theme: 'system', // system, dark or light
   siteUrl: 'https://tailwind-nextjs-starter-blog.vercel.app',

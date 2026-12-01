@@ -13,9 +13,8 @@ const profile = {
   intro:
     '我是吴漳（WZ），一名以 JavaScript / TypeScript 为主、并有 Java、Python 使用经验的全栈开发工程师。有后台系统、运营平台等产品独立开发上线经验，并持续通过自动化与 AI 工具提升交付效率。',
   email: '728176166@qq.com',
-  wechat: '728176166',
-  github: 'https://github.com/SeYan1996',
-  npm: 'https://www.npmjs.com/~seyan',
+  wechat: 'wz728176166',
+  github: 'https://github.com/WZ-shuai',
   avatar: '/static/images/avatar.jpg',
   location: '深圳',
   birth: '本科应届毕业生',
@@ -30,94 +29,67 @@ const highlights = [
 
 const skillGroups = [
   {
-    title: '前端',
+    title: '前端技术栈',
     items: [
       'Vue 2 / 3',
       'React',
+      'UniApp / 小程序',
       'TypeScript',
-      'Tailwind CSS',
-      'Ant Design',
       'JavaScript',
+      'Pinia / Vuex',
       'ECharts',
+      'SCSS',
     ],
   },
   {
-    title: '后端',
-    items: ['Node.js', 'Java', 'Python', 'Erlang'],
+    title: '后端与框架',
+    items: ['Python', 'FastAPI', 'Flask', 'Node.js', 'Java', 'Odoo'],
   },
   {
-    title: '数据存储',
-    items: ['MySQL', 'PostgreSQL', 'Redis', 'MongoDB', 'Firebase'],
+    title: '数据与中间件',
+    items: ['MySQL', 'PostgreSQL', 'Redis', 'RabbitMQ'],
   },
   {
-    title: '工程化 & 基础设施',
-    items: ['Docker', 'Linux', 'CI/CD', '低代码 amis'],
+    title: '工程化 & 工具',
+    items: ['Git', 'Linux', 'Docker', 'Vite / Webpack', 'Git 分支管理'],
   },
 ]
 
 const experiences = [
   {
-    period: '2026.02 - 2026.05',
-    role: 'AI 全栈开发工程师',
+    period: '2026.04 - 2026.12',
+    role: '前端开发工程师',
     company: 'DJI大疆创新',
-    stack: ['JavaScript', 'TypeScript', 'Fal', 'Inngest', 'Firebase', 'AI', 'OpenStore'],
+    stack: ['Vue 3', 'TypeScript', 'Pinia', 'Vite', 'Axios'],
     points: [
-      '参与 AI 创作产品的全栈开发，围绕文生图、图生图、图生视频等核心场景搭建端到端生成链路',
-      '接入 Fal 等模型平台，封装统一的模型调用层，处理参数编排、任务提交、结果轮询与异常兜底',
-      '基于 Next.js 实现创作工作流页面与生成结果展示，优化用户从 prompt 输入到作品产出的交互体验',
-      '结合 Inngest / Firebase 承载异步生成任务、用户状态与资源记录，提升长耗时 AI 任务的可追踪性和稳定性',
-      '参与 AI 生成资产的存储、状态流转与前后端协作，支持图片、视频等多模态内容的生产和管理',
+      '参与公司零售系统中后台的页面开发，根据设计图完成常规业务页面的搭建与交互实现。',
+      '封装了公共的表单与表格组件，减少重复代码编写，方便团队成员快速复用。',
+      '参与前端统一请求层的维护，配合后端实现 Token 鉴权注入与常规异常错误提示。',
+      '负责部分安全相关的配置与业务权限开发，确保用户只能访问授权的菜单与按钮。',
     ],
   },
   {
-    period: '2024.09 - 2026.01',
-    role: '全栈开发工程师',
-    company: '天悦互娱',
-    stack: ['Nest.js', 'TypeScript', 'React', 'PostgreSQL', 'Firebase', 'AI', 'RevenueCat'],
+    period: '2025.10 - 2026.04',
+    role: '前端开发工程师',
+    company: 'Midea美的集团',
+    stack: ['Vue 3', 'React', 'UniApp', 'Vite', 'Pinia'],
     points: [
-      '负责短剧 APP 后台 API 开发与日常运维，基于 Nest.js 设计数据模型并推进稳定迭代',
-      '实现基于 Firebase 的用户认证与登录体系，提升账户安全性与登录体验',
-      '接入 RevenueCat 并优化应用内购买和订阅流程，支撑产品变现能力',
-      '基于 Claude Desktop 开发 MCP Server 工具链，打通音视频到多语字幕的 AI 处理流程',
-      '使用 FFmpeg 提取音频、Whisper 生成 SRT 字幕，并结合 AI 翻译输出多语版本',
+      '参与小程序端与 PC 后台的业务开发，负责终端陈列、扫码兑付等核心功能模块。',
+      '实现表单多级联动查询与列表分页功能，配合后端接口进行数据联调与异常处理。',
+      '针对扫码模块增加了防抖处理，避免网络延迟导致的重复请求问题。',
+      '开发图片分类展示与预览交互，优化了移动端操作体验。',
     ],
   },
   {
-    period: '2023.07 - 2024.09',
-    role: '全栈开发工程师',
-    company: '唯品会',
-    stack: ['Nest.js', 'TypeScript', 'Vue 3', 'NaiveUI', 'MySQL'],
+    period: '2025.01 - 2025.10',
+    role: 'Python 全栈开发工程师',
+    company: 'FIS广州前沿',
+    stack: ['Python', 'Odoo', 'FastAPI', 'Vue 2', 'PostgreSQL'],
     points: [
-      '基于 Nest.js 设计并落地工单管理系统后台 API，规划数据模型与权限管控',
-      '用 TypeScript 实现状态机模式，把复杂的工单流转逻辑收敛到可维护的状态图',
-      '使用 Vue 3 + NaiveUI 搭建管理后台，沉淀业务组件并维护私有组件库，提升团队复用效率',
-    ],
-  },
-  {
-    period: '2021.09 - 2023.06',
-    role: '全栈开发工程师',
-    company: 'Bigo',
-    stack: ['Egg.js', 'Vue', 'Ant Design', 'amis', 'MySQL'],
-    points: [
-      '负责直播运营后台从需求到上线的全流程，使用 Vue + Ant Design 完成前端，Egg.js 支撑后台 API',
-      '搭建活动中台，将活动数据下发给多个业务后台，统一活动配置入口',
-      '设计礼包系统：抽象出多种 Excel 配置模板，自动解析、校验、入库，明显提高运营自助能力',
-      '在合适场景引入 amis 低代码平台快速生成常规页面，把工程师精力留给核心功能',
-    ],
-  },
-  {
-    period: '2018.07 - 2021.09',
-    role: '全栈开发工程师',
-    company: '深圳来画',
-    stack: ['Node.js', 'Vue', 'Golang', 'MySQL', 'Redis', 'Serverless', 'Docker'],
-    points: [
-      '参与官网与动画工具后台 API 设计开发，保障 Web / APP 端动画工具稳定运行',
-      '主导动画转换服务的 Serverless（AWS Lambda）改造，明显降低服务器成本',
-      '设计并维护平台会员及商城系统，整理多平台模式下的会员与素材管理逻辑',
-      '独立设计素材审核服务，覆盖违规检测、白名单等关键流程',
-      '运营后台全栈开发：Egg.js / Beego 提供 REST API，Vue + ElementUI + ECharts 完成可视化',
-      '搭建客服系统后台，实现文本 / 图片 / 文件多格式的在线客服会话能力',
-      '使用 Docker 将服务打包镜像，统一部署流程',
+      '基于 Odoo 框架参与企业后台系统的二次开发，负责数据增删改查与基础业务流程实现。',
+      '使用 Pandas 与 Openpyxl 处理 Excel 数据的批量导入导出，并实现相关数据的计算与校验。',
+      '基于 FastAPI + ECharts 开发数据看板，完成柱状图展示与响应式布局适配，支持多端查看。',
+      '参与移动端 APP 部分页面的维护与优化，处理接口请求与数据渲染。',
     ],
   },
 ]
@@ -153,7 +125,7 @@ const projects = [
       '使用 TypeScript 装饰器语法实现的有限状态机：通过装饰器声明状态与事件，根据当前状态触发对应动作，并支持无状态事件。已发布到 npm，仍在迭代中。',
     tags: ['TypeScript', 'Decorator', 'Node.js'],
     links: [
-      { label: 'GitHub', href: 'https://github.com/SeYan1996/ts-statemachine' },
+      { label: 'GitHub', href: 'https://github.com/WZ-shuai/ts-statemachine' },
       { label: 'npm', href: 'https://www.npmjs.com/package/@seyan/ts-statemachine' },
     ],
   },
@@ -174,8 +146,8 @@ const projects = [
 ]
 
 const interests = [
-  { emoji: '🎋', label: '竹笛（5 年）' },
-  { emoji: '🎹', label: '钢琴（在学）' },
+  { emoji: '🎸', label: '吉他（5 年）' },
+  { emoji: '🎾', label: '网球（在学）' },
   { emoji: '🏓', label: '乒乓球' },
   { emoji: '🏊', label: '游泳' },
   { emoji: '💪', label: '健身' },
@@ -229,6 +201,8 @@ export default function Page() {
             </Link>
             <Link
               href={github}
+              target="_blank"
+              rel="noopener noreferrer"
               className="hover:border-primary-400 hover:text-primary-600 dark:hover:border-primary-500 dark:hover:text-primary-300 rounded-full border border-gray-300 px-5 py-3 text-sm font-semibold text-gray-800 transition dark:border-gray-700 dark:text-gray-100"
             >
               GitHub
@@ -298,7 +272,7 @@ export default function Page() {
             技能栈
           </h2>
           <p className="mt-3 text-sm leading-6 text-gray-500 dark:text-gray-400">
-            JavaScript / TypeScript 为主，Golang 为辅，关注工程化、稳定性和最终交付。
+            JavaScript / TypeScript 为主，Java 为辅，关注工程化、稳定性和最终交付。
           </p>
           <div className="mt-6 space-y-5">
             {skillGroups.map((group) => (
@@ -381,14 +355,15 @@ export default function Page() {
           </p>
         </div>
 
-        <div className="mt-6 grid gap-4 md:grid-cols-3">
+        {/* 这里的网格布局已改回 lg:grid-cols-3，保证宽屏显示为三列 */}
+        <div className="mt-6 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
           {projects.map((project) => (
             <article
               key={project.name}
               className="hover:border-primary-300 hover:shadow-primary-500/10 dark:hover:border-primary-700 flex flex-col rounded-2xl border border-gray-200 bg-gray-50 p-5 transition hover:-translate-y-1 hover:shadow-lg dark:border-gray-800 dark:bg-gray-950"
             >
               <h3 className="text-lg font-bold text-gray-950 dark:text-gray-50">{project.name}</h3>
-              <p className="mt-3 text-sm leading-6 text-gray-600 dark:text-gray-300">
+              <p className="mt-3 flex-1 text-sm leading-6 text-gray-600 dark:text-gray-300">
                 {project.description}
               </p>
               {'highlights' in project &&
@@ -419,6 +394,8 @@ export default function Page() {
                     <Link
                       key={link.href}
                       href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="text-primary-600 hover:text-primary-700 dark:text-primary-300 dark:hover:text-primary-200"
                     >
                       {link.label} →
@@ -439,7 +416,7 @@ export default function Page() {
           </div>
           <div className="space-y-5 text-base leading-8 text-gray-300">
             <p>
-              我习惯先把问题拆成可验证的小步，再用简洁的设计和可靠的工程实现推进上线；写代码以外，喜欢在民族乐器和运动里找节奏感。
+              我习惯先把问题拆成可验证的小步，再用简洁的设计和可靠的工程实现推进上线；写代码以外，喜欢在乐器和运动里找节奏感。
             </p>
             <div className="flex flex-wrap gap-2">
               {interests.map((item) => (
@@ -453,7 +430,7 @@ export default function Page() {
               ))}
             </div>
             <p className="text-sm text-gray-400">
-              如果你在寻找一个能独立把后台 / 中后台 / 前端组合起来交付的人，欢迎通过{' '}
+              如果你觉得我的经历合适，欢迎通过{' '}
               <Link
                 href={`mailto:${email}`}
                 className="text-primary-300 hover:text-primary-200 underline-offset-4 hover:underline"

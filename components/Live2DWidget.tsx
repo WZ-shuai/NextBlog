@@ -2,8 +2,7 @@
 
 import { useEffect } from 'react'
 
-const AUTOLOAD_URL =
-  'https://fastly.jsdelivr.net/gh/stevenjoezhang/live2d-widget@latest/autoload.js'
+const AUTOLOAD_URL = 'https://fastly.jsdelivr.net/npm/live2d-widgets@1.0.1/dist/autoload.js'
 
 export default function Live2DWidget() {
   useEffect(() => {
